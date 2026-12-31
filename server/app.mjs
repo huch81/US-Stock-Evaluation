@@ -1,6 +1,6 @@
 const ENDPOINT = "/api/market-data";
 const BODY_LIMIT = "2kb";
-const VALIDATE = body => Boolean(body && !Array.isArray(body) && typeof body === "object" && Object.keys(body).length === 0);
+import { VALIDATE } from "./validation.mjs";
 import express from "express";
 import { timingSafeEqual, createHash } from "node:crypto";
 
